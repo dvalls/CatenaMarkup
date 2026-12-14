@@ -63,7 +63,9 @@ camadas: dá para reabrir e mudar depois.
 Toda captura fica guardada em `Imagens/Catena Markup`, com o aplicativo e a
 janela de onde veio. Busque por nome, tag, aplicativo ou janela; filtre por
 data ou pelas que já foram enviadas ao Catena; reabra no editor com as camadas
-intactas. Também dá para colar uma imagem copiada de outro programa. O que vai
+intactas. Duplique uma captura para anotar de outro jeito sem perder a
+primeira. No editor, a faixa de recentes troca de imagem sem fechar a janela,
+e o botão Nova captura fica sempre à mão. Também dá para colar uma imagem copiada de outro programa. O que vai
 para a lixeira some de vez depois de 30 dias.
 
 <img src="imagens/biblioteca.png" alt="Biblioteca com filtros, grade de capturas e detalhes da captura selecionada" />
