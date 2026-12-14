@@ -10,15 +10,15 @@
 </p>
 
 <p align="center">
-  <b>Versão 0.3.0</b> · 14 de dezembro de 2026
+  <b>Versão 0.3.1</b> · 14 de dezembro de 2026
 </p>
 
 ## Baixar
 
 | Sistema | Instalador | Tamanho | Para quem |
 | --- | --- | --- | --- |
-| Windows | [**Catena.Markup_0.3.0_x64-setup.exe**](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_x64-setup.exe) | 3,1 MB | A maioria: instala só para o seu usuário |
-| Windows | [**Catena.Markup_0.3.0_x64_pt-BR.msi**](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_x64_pt-BR.msi) | 4,9 MB | TI: instalação em várias máquinas (GPO, Intune) |
+| Windows | [**Catena.Markup_0.3.1_x64-setup.exe**](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.1/Catena.Markup_0.3.1_x64-setup.exe) | 3,1 MB | A maioria: instala só para o seu usuário |
+| Windows | [**Catena.Markup_0.3.1_x64_pt-BR.msi**](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.1/Catena.Markup_0.3.1_x64_pt-BR.msi) | 4,9 MB | TI: instalação em várias máquinas (GPO, Intune) |
 | Mac | [**Catena.Markup_0.3.0_universal.dmg**](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_universal.dmg) | 8,6 MB | Apple Silicon e Intel, macOS 12 ou mais novo |
 
 Quem já tem o app instalado recebe as versões novas sozinho: ao abrir (e
@@ -111,6 +111,7 @@ Windows protegeu o computador", clique em **Mais informações** e depois em
 
 ## Versões anteriores
 
+- [**0.3.0**](https://github.com/dvalls/CatenaMarkup/releases/tag/v0.3.0) · 14 de dezembro de 2026 · [Windows .exe](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_x64-setup.exe) · [Windows .msi](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_x64_pt-BR.msi) · [Mac .dmg](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_universal.dmg)
 - [**0.2.1**](https://github.com/dvalls/CatenaMarkup/releases/tag/v0.2.1) · 13 de dezembro de 2026 · [Windows .exe](https://github.com/dvalls/CatenaMarkup/releases/download/v0.2.1/Catena.Markup_0.2.1_x64-setup.exe) · [Windows .msi](https://github.com/dvalls/CatenaMarkup/releases/download/v0.2.1/Catena.Markup_0.2.1_x64_pt-BR.msi) · [Mac .dmg](https://github.com/dvalls/CatenaMarkup/releases/download/v0.2.1/Catena.Markup_0.2.1_universal.dmg)
 - [**0.2.0**](https://github.com/dvalls/CatenaMarkup/releases/tag/v0.2.0) · 13 de dezembro de 2026 · [Windows .exe](https://github.com/dvalls/CatenaMarkup/releases/download/v0.2.0/Catena.Markup_0.2.0_x64-setup.exe) · [Windows .msi](https://github.com/dvalls/CatenaMarkup/releases/download/v0.2.0/Catena.Markup_0.2.0_x64_pt-BR.msi) · [Mac .dmg](https://github.com/dvalls/CatenaMarkup/releases/download/v0.2.0/Catena.Markup_0.2.0_universal.dmg)
 - [**0.1.0**](https://github.com/dvalls/CatenaMarkup/releases/tag/v0.1.0) · 13 de dezembro de 2026 · [Windows .exe](https://github.com/dvalls/CatenaMarkup/releases/download/v0.1.0/Catena.Markup_0.1.0_x64-setup.exe) · [Windows .msi](https://github.com/dvalls/CatenaMarkup/releases/download/v0.1.0/Catena.Markup_0.1.0_x64_pt-BR.msi) · [Mac .dmg](https://github.com/dvalls/CatenaMarkup/releases/download/v0.1.0/Catena.Markup_0.1.0_universal.dmg)
