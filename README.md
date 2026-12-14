@@ -24,7 +24,8 @@
 Quem já tem o app instalado recebe as versões novas sozinho: ao abrir (e
 depois uma vez por dia) o Catena Markup confere, baixa e se atualiza assim
 que não houver captura nem janela aberta. A versão aparece no título das
-janelas e no menu do ícone.
+janelas e no menu do ícone, que também tem "Verificar atualizações…" para
+conferir na hora.
 
 ## Como funciona
 
