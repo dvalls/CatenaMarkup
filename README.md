@@ -21,8 +21,10 @@
 | Windows | [**Catena.Markup_0.3.0_x64_pt-BR.msi**](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_x64_pt-BR.msi) | 4,9 MB | TI: instalação em várias máquinas (GPO, Intune) |
 | Mac | [**Catena.Markup_0.3.0_universal.dmg**](https://github.com/dvalls/CatenaMarkup/releases/download/v0.3.0/Catena.Markup_0.3.0_universal.dmg) | 8,6 MB | Apple Silicon e Intel, macOS 12 ou mais novo |
 
-Quem já tem o app instalado recebe as versões novas sozinho: o Catena Markup
-confere uma vez por dia e pergunta antes de atualizar.
+Quem já tem o app instalado recebe as versões novas sozinho: ao abrir (e
+depois uma vez por dia) o Catena Markup confere, baixa e se atualiza assim
+que não houver captura nem janela aberta. A versão aparece no título das
+janelas e no menu do ícone.
 
 ## Como funciona
 
